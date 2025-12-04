@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Buy groceries",
+    "description": "Milk, eggs, bread",
+    "completed": true,
+    "priority": null,
+    "tags": [],
+    "due_date": null,
+    "recurrence": null,
+    "created_at": "2025-12-03T23:14:52.916414",
+    "updated_at": "2025-12-03T23:15:21.917686"
+  },
+  {
+    "id": 2,
+    "title": "Complete Phase 1 of project",
+    "description": "",
+    "completed": false,
+    "priority": null,
+    "tags": [],
+    "due_date": null,
+    "recurrence": null,
+    "created_at": "2025-12-03T23:15:06.358748",
+    "updated_at": "2025-12-03T23:15:24.087121"
+  },
+  {
+    "id": 3,
+    "title": "Fix critical bug",
+    "description": "",
+    "completed": false,
+    "priority": "high",
+    "tags": [
+      "work",
+      "urgent"
+    ],
+    "due_date": null,
+    "recurrence": null,
+    "created_at": "2025-12-03T23:32:46.838747",
+    "updated_at": "2025-12-03T23:32:46.838761"
+  },
+  {
+    "id": 4,
+    "title": "Review PR",
+    "description": "",
+    "completed": false,
+    "priority": "medium",
+    "tags": [
+      "work",
+      "code-review"
+    ],
+    "due_date": null,
+    "recurrence": null,
+    "created_at": "2025-12-03T23:32:50.036869",
+    "updated_at": "2025-12-03T23:32:50.036884"
+  },
+  {
+    "id": 5,
+    "title": "Buy coffee",
+    "description": "",
+    "completed": false,
+    "priority": "low",
+    "tags": [
+      "personal",
+      "shopping"
+    ],
+    "due_date": null,
+    "recurrence": null,
+    "created_at": "2025-12-03T23:32:56.190189",
+    "updated_at": "2025-12-03T23:32:56.190212"
+  },
+  {
+    "id": 6,
+    "title": "Task title",
+    "description": "",
+    "completed": false,
+    "priority": "high",
+    "tags": [
+      "work",
+      "urgent"
+    ],
+    "due_date": null,
+    "recurrence": null,
+    "created_at": "2025-12-03T23:38:46.397634",
+    "updated_at": "2025-12-03T23:38:46.397654"
+  },
+  {
+    "id": 7,
+    "title": "Test Recurring Task",
+    "description": "",
+    "completed": true,
+    "priority": null,
+    "tags": [],
+    "due_date": "2025-12-31T12:00:00",
+    "recurrence": "daily",
+    "created_at": "2025-12-04T10:30:25.171854",
+    "updated_at": "2025-12-04T10:30:42.421430"
+  },
+  {
+    "id": 8,
+    "title": "Test Recurring Task",
+    "description": "",
+    "completed": false,
+    "priority": null,
+    "tags": [],
+    "due_date": "2026-01-01T12:00:00",
+    "recurrence": "daily",
+    "created_at": "2025-12-04T10:30:42.421970",
+    "updated_at": "2025-12-04T10:30:42.421974"
+  }
+]
